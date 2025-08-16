@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Frameworks and Libraries
-![Boost](https://img.shields.io/badge/Boost-1.73.0-%2300599C?style=for-the-badge&logo=boost&logoColor=white)
+![Boost](https://img.shields.io/badge/Boost-1.78.0-%2300599C?style=for-the-badge&logo=boost&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Django REST](https://img.shields.io/badge/Django_REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
 
